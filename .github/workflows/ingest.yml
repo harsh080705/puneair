@@ -1,0 +1,11 @@
+# Scheduled hourly ingestion workflow placeholder (to be configured on Day 26)
+name: Hourly Ingestion
+
+on:
+  workflow_dispatch:
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hourly ingestion cron will be configured on Day 26"

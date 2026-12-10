@@ -1,0 +1,11 @@
+# CI workflow placeholder (to be configured on Day 25)
+name: CI
+
+on:
+  workflow_dispatch:
+
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "CI pipeline will be configured on Day 25"
